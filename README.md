@@ -49,3 +49,11 @@ python src/ingest_social_comments.py
 ### Git Branch
 
 feature/social-comments-ingestion
+
+## Development Workflow
+
+This project was developed using a feature-branch Git workflow.
+
+- Main branch: main
+- Feature branch: feature/social-comments-ingestion
+- Pull requests are used to merge feature development into main.
